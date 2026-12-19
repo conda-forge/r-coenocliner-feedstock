@@ -3,7 +3,7 @@
 
 package:
   name: r-coenocliner
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 548352f1a8803a3bc8ae28d1b04ffa294ab225d396baa34d4e1180af839de0aa
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
